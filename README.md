@@ -1,10 +1,8 @@
 Docker Swarm 源码分析
 ============
-[Swarm](https://github.com/docker/swarm) 是 Docker 官方推出的 Docker 容器集群管理项目。通过它，你可以在多个机器构建的集群上使用 Docker 容器，而无需关心具体被分配到哪台机器上。
+这份 2015 年的笔记分析独立运行的 Swarm Classic 集群管理器。[上游源码](https://github.com/docker-archive/classicswarm)已归档。下方的 V0.1 是笔记修订号，原文未注明上游提交。
 
-本书将剖析 Swarm 组件的代码。
-
-最新版本在线阅读：[GitBook](https://www.gitbook.io/book/yeasy/Docker_Swarm_code)。
+从[整体结构](overview/README.md)或[章节目录](SUMMARY.md)进入。使用 Docker Engine 内置的集群功能，请参阅 [Swarm mode 文档](https://docs.docker.com/engine/swarm/)。
 
 本书源码在 Github 上维护，欢迎参与：[https://github.com/yeasy/Docker_Swarm_code](https://github.com/yeasy/Docker_Swarm_code)。
 
